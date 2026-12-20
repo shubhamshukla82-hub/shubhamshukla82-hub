@@ -16,6 +16,9 @@ Today I own the foundational platform layer and partner ecosystem at Multiplier.
 
 Small, practical tools for the problems I've watched developers hit on every platform I've worked on.
 
+- **[Webhook Lab](https://github.com/shubhamshukla82-hub/webhook-lab):** catch, inspect, verify and replay webhooks, with signature checks for GitHub, Stripe, Shopify, Slack and Standard Webhooks.
+- **[JWT & SAML Debugger](https://github.com/shubhamshukla82-hub/jwt-saml-debugger):** paste a JWT or SAML response and see what's inside, whether it's valid, and the most likely reason a login is failing. Runs entirely in the browser.
+- **[Specmock](https://github.com/shubhamshukla82-hub/specmock):** paste an OpenAPI spec and get readable docs plus a working mock API with request validation.
 - **[Prompt Engineer](https://github.com/shubhamshukla82-hub/prompt-engineer):** a tiny local app that turns a plain request into a well-structured prompt, with no API key needed.
 
 **Toolkit:** REST APIs, webhooks, SDKs, iPaaS, OAuth, SSO, RBAC/ABAC, Python, SQL, Postman, Swagger, MuleSoft, Workato.
